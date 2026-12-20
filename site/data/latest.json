@@ -65,17 +65,17 @@
     "_file": "briefs/2026/12/2026-12-14-tech.md"
   },
   "trade": {
-    "date": "2026-12-13",
+    "date": "2026-12-20",
     "day": "Sunday",
-    "topic": "Export Trade Trends",
+    "topic": "Import Trade Trends",
     "category": "trade",
-    "week_number": "50",
+    "week_number": "51",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-13-trade.md"
+    "_file": "briefs/2026/12/2026-12-20-trade.md"
   },
   "energy": {
     "date": "2026-12-17",
