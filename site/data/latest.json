@@ -13,30 +13,30 @@
     "_file": "briefs/2026/12/2026-12-19-governance.md"
   },
   "agribusiness": {
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "day": "Wednesday",
     "topic": "Agribusiness & Commodities",
     "category": "agribusiness",
-    "week_number": "51",
+    "week_number": "52",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-16-agribusiness.md"
+    "_file": "briefs/2026/12/2026-12-23-agribusiness.md"
   },
   "crypto": {
-    "date": "2026-12-15",
+    "date": "2026-12-22",
     "day": "Tuesday",
     "topic": "Crypto & Digital Assets",
     "category": "crypto",
-    "week_number": "51",
+    "week_number": "52",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-15-crypto.md"
+    "_file": "briefs/2026/12/2026-12-22-crypto.md"
   },
   "stocks": {
     "date": "2026-12-18",
@@ -78,16 +78,16 @@
     "_file": "briefs/2026/12/2026-12-20-trade.md"
   },
   "energy": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "day": "Thursday",
     "topic": "Renewable Energy & Power",
     "category": "energy",
-    "week_number": "51",
-    "sentiment": "bullish",
+    "week_number": "52",
+    "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-17-energy.md"
+    "_file": "briefs/2026/12/2026-12-24-energy.md"
   }
 }
