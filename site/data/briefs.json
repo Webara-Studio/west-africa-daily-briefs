@@ -2496,6 +2496,32 @@
     "_file": "briefs/2026/12/2026-12-21-tech.md"
   },
   {
+    "date": "2026-12-22",
+    "day": "Tuesday",
+    "topic": "Crypto & Digital Assets",
+    "category": "crypto",
+    "week_number": "52",
+    "sentiment": "mixed",
+    "key_takeaways": "",
+    "opportunities": "",
+    "watch_list": "",
+    "sources": "",
+    "_file": "briefs/2026/12/2026-12-22-crypto.md"
+  },
+  {
+    "date": "2026-12-23",
+    "day": "Wednesday",
+    "topic": "Agribusiness & Commodities",
+    "category": "agribusiness",
+    "week_number": "52",
+    "sentiment": "mixed",
+    "key_takeaways": "",
+    "opportunities": "",
+    "watch_list": "",
+    "sources": "",
+    "_file": "briefs/2026/12/2026-12-23-agribusiness.md"
+  },
+  {
     "date": "2026-12-24",
     "day": "Thursday",
     "topic": "Renewable Energy & Power",
@@ -2520,5 +2546,18 @@
     "watch_list": "",
     "sources": "",
     "_file": "briefs/2026/12/2026-12-25-stocks.md"
+  },
+  {
+    "date": "2026-12-26",
+    "day": "Saturday",
+    "topic": "Governance, Elections, Regulation & Trade",
+    "category": "governance",
+    "week_number": "52",
+    "sentiment": "mixed",
+    "key_takeaways": "",
+    "opportunities": "",
+    "watch_list": "",
+    "sources": "",
+    "_file": "briefs/2026/12/2026-12-26-governance.md"
   }
 ]

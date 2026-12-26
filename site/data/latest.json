@@ -1,42 +1,42 @@
 {
   "governance": {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "day": "Saturday",
     "topic": "Governance, Elections, Regulation & Trade",
     "category": "governance",
-    "week_number": "51",
+    "week_number": "52",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-19-governance.md"
+    "_file": "briefs/2026/12/2026-12-26-governance.md"
   },
   "agribusiness": {
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "day": "Wednesday",
     "topic": "Agribusiness & Commodities",
     "category": "agribusiness",
-    "week_number": "51",
+    "week_number": "52",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-16-agribusiness.md"
+    "_file": "briefs/2026/12/2026-12-23-agribusiness.md"
   },
   "crypto": {
-    "date": "2026-12-15",
+    "date": "2026-12-22",
     "day": "Tuesday",
     "topic": "Crypto & Digital Assets",
     "category": "crypto",
-    "week_number": "51",
+    "week_number": "52",
     "sentiment": "mixed",
     "key_takeaways": "",
     "opportunities": "",
     "watch_list": "",
     "sources": "",
-    "_file": "briefs/2026/12/2026-12-15-crypto.md"
+    "_file": "briefs/2026/12/2026-12-22-crypto.md"
   },
   "stocks": {
     "date": "2026-12-25",
