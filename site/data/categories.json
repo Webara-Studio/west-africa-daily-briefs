@@ -718,6 +718,19 @@
       "_file": "briefs/2026/12/2026-12-16-agribusiness.md"
     },
     {
+      "date": "2026-12-23",
+      "day": "Wednesday",
+      "topic": "Agribusiness & Commodities",
+      "category": "agribusiness",
+      "week_number": "52",
+      "sentiment": "mixed",
+      "key_takeaways": "",
+      "opportunities": "",
+      "watch_list": "",
+      "sources": "",
+      "_file": "briefs/2026/12/2026-12-23-agribusiness.md"
+    },
+    {
       "date": "2026-12-30",
       "day": "Wednesday",
       "topic": "Agribusiness & Commodities",
@@ -1095,6 +1108,19 @@
       "watch_list": "",
       "sources": "",
       "_file": "briefs/2026/12/2026-12-15-crypto.md"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tuesday",
+      "topic": "Crypto & Digital Assets",
+      "category": "crypto",
+      "week_number": "52",
+      "sentiment": "mixed",
+      "key_takeaways": "",
+      "opportunities": "",
+      "watch_list": "",
+      "sources": "",
+      "_file": "briefs/2026/12/2026-12-22-crypto.md"
     },
     {
       "date": "2026-12-29",
@@ -1487,6 +1513,19 @@
       "watch_list": "",
       "sources": "",
       "_file": "briefs/2026/12/2026-12-25-stocks.md"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "Friday",
+      "topic": "IPOs & Stock Market Watch",
+      "category": "stocks",
+      "week_number": "53",
+      "sentiment": "mixed",
+      "key_takeaways": "",
+      "opportunities": "",
+      "watch_list": "",
+      "sources": "",
+      "_file": "briefs/2027/01/2027-01-01-stocks.md"
     }
   ],
   "tech": [
